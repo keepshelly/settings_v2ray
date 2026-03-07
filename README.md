@@ -47,6 +47,8 @@
 
 <img width="1919" height="1021" alt="image" src="https://github.com/user-attachments/assets/94a447e7-3d2f-40de-83cd-bc5c3a3611a4" />
 
+### Настройки ставьте как у меня ↑
+
 <img width="1214" height="838" alt="image" src="https://github.com/user-attachments/assets/37f72e1f-9d3c-4971-aff4-83574effd631" />
 
 <img width="1095" height="460" alt="image" src="https://github.com/user-attachments/assets/1f1d71f4-79d1-4c99-a6cb-10d03530dee2" />
